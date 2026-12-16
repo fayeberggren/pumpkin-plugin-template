@@ -1,0 +1,19 @@
+[package]
+name = "pumpkin-plugin-template"
+version = "0.1.0"
+edition = "2024"
+authors = ["Faye Berggren"]
+description = "Template for Rust WebAssembly plugins targeting PumpkinMC."
+license = "Apache-2.0"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+pumpkin-plugin-api = "0.3.0"
+tracing = "0.1"
+
+[profile.release]
+opt-level = "s"
+lto = true
+strip = true
